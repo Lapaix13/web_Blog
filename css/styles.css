@@ -1,0 +1,264 @@
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+}
+header img {
+    height: 150px;
+    margin-right: 20px; /* ปรับให้เหมาะสม */
+}
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+.search-bar input[type="text"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 200px;
+}
+.search-bar button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.hero {
+    background-image: url('../image/28458093993_09a8804263_k1.jpg');
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.hero h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 48px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+.tab-bar {
+    display: flex;
+    background-color: #8f0606;
+    padding: 10px;
+    justify-content: center;
+    flex-wrap: wrap; /* ทำให้สามารถเลื่อนออกได้ในมือถือ */
+}
+.tab-bar a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+    margin: 5px;
+}
+.tab-bar a:hover {
+    background-color: #e59400;
+}
+.tab-bar a.active {
+    background-color: gray;
+}
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.card {
+    width: 280px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* ทำให้ภาพไม่เสียสัดส่วน */
+}
+.card h3 {
+    margin: 0;
+    padding: 10px;
+    background-color: #8f0606;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+.card p {
+    padding: 10px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+.card a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    background-color: #e59400;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+.card a:hover {
+    background-color: #8f0606;
+}
+
+footer {
+    background-color: #8f0606; /* สีแดง */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+footer .container .links,
+footer .container .contact {
+    width: 30%;
+}
+footer .container .links ul {
+    list-style: none;
+    padding: 0;
+}
+footer .container .links ul li {
+    margin-bottom: 10px;
+}
+footer .container .contact p {
+    margin: 5px 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+        bottom: 10px;
+        left: 10px;
+    }
+    header img {
+        height: 120px;
+        margin-right: 10px;
+    }
+    .search-bar input[type="text"] {
+        width: 150px;
+    }
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+    footer .container .links,
+    footer .container .contact {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
+
+/* For smaller devices like phones */
+@media (max-width: 480px) {
+    header img {
+        height: 100px;
+        margin-right: 5px;
+    }
+    .search-bar input[type="text"] {
+        width: 120px;
+    }
+    .tab-bar a {
+        padding: 8px 12px;
+    }
+    .card {
+        width: 90%;
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+    text-align: center;
+}
+
+#topPlacesList {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* รูปแบบของกล่องรายการ */
+#topPlacesList li {
+    list-style: none;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: white;
+    width: 250px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+#topPlacesList li:hover {
+    transform: scale(1.05);
+}
+
+/* การจัดการรูปภาพ */
+.place-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;  /* ทำให้รูปภาพพอดีกับกรอบ */
+    border-radius: 8px 8px 0 0;
+}
+
+.place-name {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 10px 0 5px;
+}
+
+.rating, .review-count {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* ปรับบรรทัดดาว */
+.place {
+    display: flex;
+    flex-direction: column; /* จัดเรียงในแนวตั้ง */
+    align-items: flex-start; /* จัดให้ข้อความและดาวอยู่ทางซ้าย */
+    padding: 10px;
+}
+.place .averageRating {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 0px; /* ไม่มีระยะห่างระหว่างข้อความและดาว */
+}
+.place .starRating {
+    font-size: 18px;
+    color: #FFD700; /* สีทองสำหรับดาว */
+    line-height: 1; /* ระยะห่างระหว่างบรรทัดเป็น 1 */
+    padding-top: 0px; /* ไม่มีการเว้นระยะจากข้อความ */
+    margin-top: -2px; /* ลดระยะห่างระหว่างข้อความกับดาวให้ใกล้กัน */
+}
